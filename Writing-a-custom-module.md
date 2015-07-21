@@ -1,12 +1,12 @@
 Creating a new KInspector module requires two basic things:
 
 1. Creating a class implementing the KInspector.Core.IModule interface.
-2. Placing the resulting DLL in the same folder as the KInspector executable
+2. Placing this class within the KInspector.Modules project
 
-Thanks to the utilization of Ninject, all implementations of _IModule_ interface are automatically discovered at runtime. Typically you will develop new modules in the current KInspector solution (all module implementations are located in KInspector.Modules project) so step 2 can be omitted.
+All implementations of _IModule_ interface are automatically discovered at runtime and displayed in the UI.
 
 ## IModule interface implementation
-The interface contains two methods - **GetModuleMetadata** and **GetResults** which describe the module functionality (by utilizing the ModuleMetadata class) and get the results of module execution respectively. For example, take a look at the [Application restarts](https://github.com/Kentico/KInspector/blob/master/KInspector.Modules/Modules/EventLog/ApplicationRestartsModule.cs) module implementation.
+The interface contains two methods - **GetModuleMetadata** and **GetResults** which describe the module functionality and get the results of a module execution. For example, take a look at the implementation of the [Application restarts](https://github.com/Kentico/KInspector/blob/master/KInspector.Modules/Modules/EventLog/ApplicationRestartsModule.cs) module.
 
 You should always provide users with sufficient and relevant information regarding what the module does and how to interpret the results (either by including your own description or via external links).
 
