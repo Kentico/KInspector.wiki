@@ -1,13 +1,5 @@
-KInspector is an application for analyzing Kentico CMS. It was developed by the consulting department to automatize common tasks. It checks for the CMS performance and health by running a lot of modules. It supports work with the database, filesystem as well as with the API. It's written as a single page application running in the .NET environment.
- 
-The tool has three parts
+KInspector is an application for analyzing **Kentico CMS**. It was developed by the consulting department to automatize common tasks.
 
-- Setup 
-    - contains modules that make setup CMS instance easier
-    - (e.g.: adding localhost license, adding a user with administration privileges).
-- Analysis 
-    - contains modules that analyze performance and health
-    - (e.g.: Event log errors, Big tables)
-- Security 
-    - modules checking for potential security issues
-    - (e.g.: XSS, SQL injection)
+The application contains three types of modules. The **setup** modules that somehow makes easier setup of the CMS instance (e.g.: adding localhost license). The **analysis**  modules checks for the performance and health and the **security** modules are checking for potential security issues like XSS or SQL injection throughout the system.
+
+The KInspector is written as an independent .NET application from Kentico CMS and could analyze **any version** of it. It supports work with the database, filesystem as well as with the API.
