@@ -5,5 +5,5 @@ KInspector is a tool that si developed under the consulting department and is de
 The tool has three parts:
 
 - Setup - Automatization of the setup tasks like inserting license for localhost, adding a user with administration rights etc.
-- Analysis - automatization of tasks that analyse data etc.
-- Security - Automatization of tasks for performing security audit
+- Analysis - automatization of tasks that analyse data
+- Security - automatization of tasks for performing security audit
