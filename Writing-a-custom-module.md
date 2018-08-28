@@ -23,3 +23,5 @@ When developing new modules within the KInspector.Modules project, follow the fo
 - Probe file
     - _.\ProbeData_ folder or subfolder
     - In the file's properties, don't forget to set **Copy to Output Directory** to _Copy Always_ and set the **Build Action** to _Content_.
+
+![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/KInspector/wiki/Writing-a-custom-module?pixel)
