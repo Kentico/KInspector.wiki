@@ -39,3 +39,5 @@ Most likely, you have forgotten to set the Build Action to Content in the _.aspx
 Make sure that in the .aspx file, the Page element uses CodeFile and not CodeBehind attribute to specify the Web Form's code (IIS can compile code files at runtime whereas it expects code behind to be already compiled).
 
 Make sure the Web Form consists of _.aspx_, _.aspx.cs_ and _.designer.cs_ files. If you have developed your probe in Kentico Web Site environment, the designer file will be missing. You should develop in a Web Application environment and then just make sure the CodeBehind attribute is replaced by CodeFile.
+
+![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/KInspector/wiki/Utilizing-a-probe?pixel)
